@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@media screen and (max-width: 1024px) {
+    .tiles img {
+      height: 28px;
+      width: 28px;
+    }
+}
+@media screen and (min-width: 1024px) {
+    .tiles img {
+      height: 50px;
+      width: 50px;
+    }
+}
+
+.tiles img {
+  -webkit-user-drag: none; 
+  -moz-user-drag: none;
+  cursor: pointer;
+}
