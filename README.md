@@ -20,11 +20,8 @@ A fully functional **offline multiplayer chess game** built with **React**. Supp
 
 ## 🖥 Screenshots
 
-![Chess Board](./screenshots/board.png)  
-![Pawn Promotion](./screenshots/promotion.png)  
-![King in Check Highlight](./screenshots/check.png)
+![Chess Board](./public/chess.png)  
 
-*(Add your actual screenshots or GIFs here)*
 
 ---
 
